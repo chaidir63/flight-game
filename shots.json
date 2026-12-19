@@ -1,0 +1,6 @@
+[
+  { "name": "01-cover.jpg", "url": "game/index.html?seed=bingo-dawn" },
+  { "name": "02-career.jpg", "url": "game/index.html?seed=bingo-dawn&screen=career" },
+  { "name": "03-storm.jpg", "url": "game/index.html?seed=bingo-dawn&screen=storm" },
+  { "name": "04-landing.jpg", "url": "game/index.html?seed=bingo-dawn&screen=landing" }
+]
